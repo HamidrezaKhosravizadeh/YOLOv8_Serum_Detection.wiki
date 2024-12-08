@@ -37,7 +37,7 @@ Key Features:
 ### Steps:
 1. Clone the repository:
    ```bash
-   git clone https://github.com/HamidrezaKhosravizadeh/YOLO.git
+   git clone https://github.com/HamidrezaKhosravizadeh/YOLOv8_Serum_Detection.git
    cd YOLO
    ```
 
