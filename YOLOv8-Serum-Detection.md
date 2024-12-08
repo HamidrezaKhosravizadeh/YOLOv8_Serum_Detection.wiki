@@ -122,6 +122,6 @@ Fork the repository, make changes, and create a pull request.
 
 ## License
 
-This project is licensed under the MIT License. See the [[LICENSE](https://chatgpt.com/LICENSE)](../LICENSE) file for more details.
+This project is licensed under the MIT License. See the [[LICENSE](https://github.com/HamidrezaKhosravizadeh)](../LICENSE) file for more details.
 
 ---
